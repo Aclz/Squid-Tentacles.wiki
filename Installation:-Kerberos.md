@@ -23,4 +23,14 @@ We need Kerberos for several tasks: for Squid to authenticate proxy users and fo
 1. At a domain controller create a proxy-server computer account and name it appropriately.
 
 1. Generate a key file for further authorization  
-`ktpass.exe /princ HTTP/<squidservername.domain.local@DOMAIN.LOCAL> /mapuser <squidservername$@DOMAIN.LOCAL> /crypto ALL /ptype KRB5_NT_PRINCIPAL /pass +rndpass /out C:\http.<squidservername>.keytab`
+`ktpass.exe /princ HTTP/<squidservername.domain.local@DOMAIN.LOCAL> /mapuser <squidservername$@DOMAIN.LOCAL> /crypto ALL /ptype KRB5_NT_PRINCIPAL /pass +rndpass /out C:\http.<squidservername>.keytab`  
+Don't worry about possible warning messages as long as file was created.
+
+1. Upload generated keytab file to /etc directory of our proxy server.
+
+1. Check keytab file, with its aid let's try to get a Kerberos ticket:  
+`kinit -V -k -t /usr/local/bin/tentacles/share/http.<squidservername>.keytab HTTP/<squidservername>.domain.local`  
+`klist`
+
+1. If some tickets listed - all work as expected, can safely destroy them again  
+`kdestroy`
