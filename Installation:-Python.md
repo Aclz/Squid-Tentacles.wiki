@@ -1,6 +1,6 @@
-1. Install virtualenv  
-## Python
+## Installation: Python
 
+1. Install virtualenv  
 `sudo apt-get install python-virtualenv`
 
 1. Create directory structure  
