@@ -1,5 +1,3 @@
-## Installation: NTP
-
 NTP is crucial for Kerberos authentication.  
 
 1. Install an NTP-client for time sync with AD DC  
