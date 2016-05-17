@@ -23,5 +23,5 @@ Welcome to the Squid-Tentacles wiki!
 1. Create virtual environment  
 `virtualenv --python=python3 python3`
 
-1. Install python dev packages needed for future package compilation
+1. Install python dev packages needed for future package compilation  
 `sudo apt-get install python3-dev`
