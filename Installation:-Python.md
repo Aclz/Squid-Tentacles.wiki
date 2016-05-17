@@ -1,5 +1,3 @@
-## Installation: Python
-
 1. Install virtualenv  
 `sudo apt-get install python-virtualenv`
 
