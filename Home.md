@@ -33,8 +33,8 @@ NTP is crucial for Kerberos authentication.
 `sudo apt-get install ntp`
 
 1. Put DC FQDNs to **/etc/ntp.conf**  
-`_server dc1.domain.local_`  
-`_server dc2.domain.local_`
+`server dc1.domain.local`  
+`server dc2.domain.local`
 
 1. Restart ntp service  
 `sudo service ntp restart`
