@@ -1,10 +1,10 @@
-### Requirements
+### 0. Requirements
 * Ubuntu 14.04 LTS or other shipped with Python3 and Squid 3.2 in repo (otherwise would have to install them manually)
 * SSH access
 
 Non-Linux installations are also possible, but need more effort.
 
-### Prerequisites
+### 1. Prerequisites
 1. [[Python|Installation:-Python]]
 1. [[NTP|Installation:-NTP]]
 1. [[Kerberos|Installation:-Kerberos]]
@@ -12,7 +12,7 @@ Non-Linux installations are also possible, but need more effort.
 1. [[uWSGI|Installation:-uWSGI]]
 1. [[Nginx|Installation:-Nginx]]
 
-### Installation
+### 2. Installation
 1. [[Flask|Installation:-Flask]]
 1. [[SQLAlchemy|Installation:-SQLAlchemy]]
 1. [[Ext JS|Installation:-Ext JS]]
