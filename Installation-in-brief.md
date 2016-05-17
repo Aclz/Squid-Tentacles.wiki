@@ -5,7 +5,6 @@
 Non-Linux installations are also possible, but need more effort.
 
 ### Prerequisites
-
 1. [[Python|Installation:-Python]]
 1. [[NTP|Installation:-NTP]]
 1. [[Kerberos|Installation:-Kerberos]]
@@ -14,11 +13,7 @@ Non-Linux installations are also possible, but need more effort.
 1. [[Nginx|Installation:-Nginx]]
 
 ### Installation
-
-### [[1. Flask|Installation:-Flask]]
-
-### [[2. SQLAlchemy|Installation:-SQLAlchemy]]
-
-### [[3. Ext JS|Installation:-Ext JS]]
-
-### [[4. Squid|Installation:-Squid]]
+1. [[Flask|Installation:-Flask]]
+1. [[SQLAlchemy|Installation:-SQLAlchemy]]
+1. [[Ext JS|Installation:-Ext JS]]
+1. [[Squid|Installation:-Squid]]
