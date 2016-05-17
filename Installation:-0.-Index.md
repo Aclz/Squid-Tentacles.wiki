@@ -5,9 +5,9 @@
 Non-Linux installations are also possible, but need more effort.
 
 ### 1. Prerequisites
-1. [[Python|Installation:-Python]]
-1. [[NTP|Installation:-NTP]]
-1. [[Kerberos|Installation:-Kerberos]]
+1. [[Python|Installation:-1.1.-Python]]
+1. [[NTP|Installation:-1.2.-NTP]]
+1. [[Kerberos|Installation:-1.3.-Kerberos]]
 1. [[MySQL|Installation:-MySQL]]
 1. [[uWSGI|Installation:-uWSGI]]
 1. [[Nginx|Installation:-Nginx]]
