@@ -4,7 +4,7 @@
 * Ubuntu 14.04 LTS or other shipped with Python3 and Squid 3.2 in repo (otherwise would have to install them manually)
 * SSH access
 
-Non-Linux installations also possible, but need more effort.
+Non-Linux installations are also possible, but need more effort.
 
 ### [[1. Python|Installation:-Python]]
 
