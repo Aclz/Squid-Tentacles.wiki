@@ -33,5 +33,8 @@ Don't worry about possible warning messages as long as file was created.
 1. If some tickets listed - all work as expected, can safely destroy them again:  
 `kdestroy`
 
-1. Now its time to connect all this with python stuff. Let's first install all the necessary Ldap3 packages:  
-`/usr/local/bin/tentacles/python2/bin/pip install gssapi ldap3`
+1. Now its time to connect all this with python stuff. Let's first install all the necessary packages:  
+`/usr/local/bin/tentacles/python2/bin/pip install gssapi ldap3`  
+`Ldap3` is an essential package to read Active Directory objects and `gssapi` is the required dependency to use Kerberos LDAP authentication.
+
+1. To test these
