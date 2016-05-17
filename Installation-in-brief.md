@@ -1,5 +1,3 @@
-Welcome to the Squid-Tentacles wiki!
-
 # Installation in brief
 
 ### Prerequisites
