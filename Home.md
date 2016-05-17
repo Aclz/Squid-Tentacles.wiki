@@ -3,7 +3,7 @@ Welcome to the Squid-Tentacles wiki!
 # Installation in brief
 
 ### Prerequisites
-* Ubuntu 14.04 LTS or other shipped with Squid 3.2 and Python3 (otherwise would have to install them manually)
+* Ubuntu 14.04 LTS or other shipped with Python3 and Squid 3.2 in repo (otherwise would have to install them manually)
 * SSH access
 
 ### Python
@@ -25,3 +25,21 @@ Welcome to the Squid-Tentacles wiki!
 
 1. Install python dev packages needed for future package compilation  
 `sudo apt-get install python3-dev`
+
+### NTP
+NTP is crucial for Kerberos authentication.  
+
+1. Install an NTP-client for time sync with AD DC  
+`sudo apt-get install ntp`
+
+1. Put DC FQDNs to **/etc/ntp.conf**  
+`_server dc1.domain.local_`  
+`_server dc2.domain.local_`
+
+1. Restart ntp service  
+`sudo service ntp restart`
+
+1. Check syncronization  
+`ntpq –p`
+
+At this point the DCs listed above would be displayed with a slight time difference between them. 
