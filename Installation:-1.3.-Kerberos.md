@@ -33,6 +33,5 @@ Don't worry about possible warning messages as long as file was created.
 1. If some tickets listed - all work as expected, can safely destroy them again:  
 `kdestroy`
 
-1. Now its time to connect all this with python stuff. Let's first install all necessary packages:  
-`sudo apt-get install libldap2-dev libsasl2-modules-gssapi-mit`  
+1. Now its time to connect all this with python stuff. Let's first install the necessary Ldap3 package:  
 `/usr/local/bin/tentacles/python2/bin/pip install ldap3`
