@@ -37,4 +37,4 @@ Don't worry about possible warning messages as long as file was created.
 `/usr/local/bin/tentacles/python2/bin/pip install gssapi ldap3`  
 `Ldap3` is an essential package to read Active Directory objects and `gssapi` is the required dependency to use Kerberos LDAP authentication.
 
-1. To test these
+1. To test these lets edit the **VARIABLES** block of a test file `/usr/local/bin/tentacles/test_ldap_kerberos.py` and execute it. If you get a list of user objects - we are on a right way then.
