@@ -34,6 +34,5 @@ Don't worry about possible warning messages as long as file was created.
 `kdestroy`
 
 1. Now its time to connect all this with python stuff. Let's first install all necessary packages:  
-`sudo apt-get install libldap2-dev libsasl2-modules-gssapi-mit  `
-`sudo apt-get install libsasl2-modules-gssapi-mit  `
+`sudo apt-get install libldap2-dev libsasl2-modules-gssapi-mit`  
 `/usr/local/bin/tentacles/python2/bin/pip install python_ldap`
