@@ -4,7 +4,7 @@ Requirements:
 
 Non-Linux installations are also possible, but need more effort.
 
-This manual covers all the aspects of installing Squid proxy server and Tentacles management system from scratch. All you need is vanilla Linux server installation. One may skip any part of this document if it describes any component which has already been set up.
+This manual covers all the aspects of installing Squid proxy server and Tentacles management system from scratch. All you need is vanilla Linux server installation with network stack and SSH working. One may skip any part of this document if it describes any component which has already been set up.
 
 ### 0. Project structure
 1. [[Project structure|Installation:-0.-Project-structure]]
