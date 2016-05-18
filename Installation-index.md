@@ -1,8 +1,11 @@
-### 0. Requirements
+Requirements
 * Ubuntu 14.04 LTS or other shipped with Python3 and Squid 3.2+ in repo (otherwise would have to install/build them manually)
 * SSH access for setup
 
 Non-Linux installations are also possible, but need more effort.
+
+### 0. Project structure
+1. [[Project structure|Installation:-0.-Project-structure]]
 
 ### 1. Prerequisites
 1. [[Python|Installation:-1.1.-Python]]
