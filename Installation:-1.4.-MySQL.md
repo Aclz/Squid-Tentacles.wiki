@@ -14,3 +14,5 @@ You would have to change it to `127.0.0.1` once the setup is over and everything
 `mysql> GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY '<root password>' WITH GRANT OPTION;`  
 `mysql> FLUSH PRIVILEGES;`  
 `mysql> exit`
+
+1. Now we should create a database with its internal structure and insert some predefined values. One can do it either via favourite GUI tool, or running script files from console mysql utility mentioned above. All the necessary SQL-scripts can be found under `/usr/local/bin/tentacles/sql` location.
