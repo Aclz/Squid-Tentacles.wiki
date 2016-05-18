@@ -1,6 +1,6 @@
 RDBMS would contain all the user information and traffic logs needed for project to function. Currently only MySQL is supported.
 
-Installation is trivial:
+Installation is trivial:  
 1. Install server:  
 `$ sudo apt-get install mysql-server`  
 You would have to think up a root password.
