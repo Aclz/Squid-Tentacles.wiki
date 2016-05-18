@@ -13,7 +13,7 @@ Non-Linux installations are also possible, but need more effort.
 1. [[Kerberos|Installation:-1.3.-Kerberos]]
 1. [[MySQL|Installation:-1.4.-MySQL]]
 1. [[uWSGI|Installation:-1.5.-uWSGI]]
-1. [[Nginx|Installation:-1.6.-Nginx]]
+1. [[nginx|Installation:-1.6.-nginx]]
 
 ### 2. Installation
 1. [[Flask|Installation:-2.1.-Flask]]
