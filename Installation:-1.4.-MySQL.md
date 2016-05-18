@@ -16,3 +16,6 @@ You would have to change it to `127.0.0.1` once the setup is over and everything
 `mysql> exit`
 
 1. Now we should create a database with its internal structure and insert some predefined values. One can do it either via favourite GUI tool, or running script files from console mysql utility mentioned above. All the necessary SQL-scripts can be found under `/usr/local/bin/tentacles/sql` location.
+
+1. After database creation it is time to install an appropriate mysql connector for python. My choice is PyMySQL:  
+`$ /usr/local/bin/tentacles/python2/bin/pip install PyMySQL`
