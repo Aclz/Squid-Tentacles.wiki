@@ -1,3 +1,3 @@
 Welcome to the Squid-Tentacles wiki!
 
-[Installation manual](Installation-index)
+[Installation manual (unfinished)](Installation-index)
