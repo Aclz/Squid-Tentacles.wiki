@@ -39,4 +39,4 @@ Don't worry about possible warning messages as long as file was created.
 
 1. To test these lets edit the **VARIABLES** block of a test file  
 `/usr/local/bin/tentacles/test/test_ldap_kerberos.py`  
-and execute it. If you get a list of user objects - we are on a right way then.
+and execute it. If you get a list of user objects - we are on a right way.
