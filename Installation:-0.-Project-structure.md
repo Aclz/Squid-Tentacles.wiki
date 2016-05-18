@@ -7,8 +7,8 @@
 `/usr/local/bin/tentacles/test`  
 `/usr/local/bin/tentacles/www`  
 
-The first one would contain backend in the form of python virtual environment and other Squid-related helper scripts.  
+The `python` directory would contain backend in the form of python virtual environment and other Squid-related helper scripts.  
 
-The second one would contain useful debug scripts to clear it out if something would go wrong during setup.  
+The `test` directory  would contain useful debug scripts to clear it out if something would go wrong during setup.  
 
-The last one would contain Ext JS frontend with some extra URL-redirector error HTML pages.
+The `www` directory would contain Ext JS frontend with some extra URL-redirector error HTML pages.
