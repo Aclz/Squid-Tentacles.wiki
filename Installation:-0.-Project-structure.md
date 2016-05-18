@@ -11,4 +11,4 @@ The `python` directory would contain backend in the form of python virtual envir
 
 The `test` directory  would contain useful debug scripts to clear it out if something went wrong during setup.  
 
-The `www` directory would contain Ext JS frontend with some extra URL-redirector error HTML pages.
+The `www` directory would contain Ext JS frontend with some extra URL-redirector related HTML error pages.
