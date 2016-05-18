@@ -2,7 +2,7 @@ RDBMS would contain all the user information and traffic logs needed for project
 
 Installation is trivial:  
 
-1. Install server:  
+1. Install MySQL daemon:  
 `$ sudo apt-get install mysql-server`  
 You would have to think up a root password.
 
