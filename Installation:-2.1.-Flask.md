@@ -1,6 +1,6 @@
 We need Flask microframework in order to implement the backend's RESTful interface.
 
-1. Flask is a python packet, so we install it with pep:  
+1. Flask is a python packet, so we'd better install it with pep:  
 `/usr/local/bin/tentacles/python3/bin/pip install flask`
 
 1. Let's check if it already works with another test script:
