@@ -6,7 +6,7 @@ Installation is trivial:
 `$ sudo apt-get install mysql-server`  
 You would have to think up a root password.
 
-1. For setup convenience let's change the `/etc/mysql/my.cnf` config file in order the service to listen to localnet adapter:  
+1. For setup convenience let's change the `/etc/mysql/my.cnf` config file's `bind-address` parameter in order the service to listen to localnet adapter:  
 `bind-address = <server's localnet address>`  
 You would have to change it to `127.0.0.1` once the setup is over and everything is up and running.
 
