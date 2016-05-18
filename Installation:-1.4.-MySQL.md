@@ -10,7 +10,7 @@ You would have to think up a root password.
 You would have to change it to `127.0.0.1` once the setup is over and everything is up and running.
 
 1. For now let's allow root to connect to service remotely:  
-`$ mysql –uroot -p<root password>`  
-`> GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY '<root password>' WITH GRANT OPTION;`  
-`> FLUSH PRIVILEGES;`  
-`> exit`
+`$ mysql -uroot -p<root password>`  
+`mysql> GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY '<root password>' WITH GRANT OPTION;`  
+`mysql> FLUSH PRIVILEGES;`  
+`mysql> exit`
