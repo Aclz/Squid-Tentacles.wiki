@@ -9,6 +9,6 @@
 
 The `python` directory would contain backend in the form of python virtual environment and other Squid-related helper scripts.  
 
-The `test` directory  would contain useful debug scripts to clear it out if something would go wrong during setup.  
+The `test` directory  would contain useful debug scripts to clear it out if something went wrong during setup.  
 
 The `www` directory would contain Ext JS frontend with some extra URL-redirector error HTML pages.
